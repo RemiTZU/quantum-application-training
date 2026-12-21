@@ -4,7 +4,7 @@ iqm-client[qiskit]==33.0.5
 numpy==2.2.6
 scipy==1.15.3
 matplotlib==3.10.3
-plotly==6.1.2
+plotly==6.5.0
 ipywidgets==8.1.7
 jupyterlab==4.4.4
 pytest==8.4.1
